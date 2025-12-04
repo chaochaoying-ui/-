@@ -1,0 +1,5 @@
+{
+  "name": "InstiTracker AI",
+  "description": "An intelligent dashboard for tracking institutional stock holdings, analyzing fund flows, and monitoring dynamic position changes using Gemini AI.",
+  "requestFramePermissions": []
+}
